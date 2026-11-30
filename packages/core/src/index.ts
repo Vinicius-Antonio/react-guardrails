@@ -1,3 +1,5 @@
+export { ActionButton } from './ActionButton';
+export { useSafeAction } from './useSafeAction';
 export type {
   ActionButtonProps,
   ActionStatus,
