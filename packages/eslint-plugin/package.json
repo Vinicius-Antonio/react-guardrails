@@ -1,0 +1,31 @@
+{
+  "name": "@react-guardrails/eslint-plugin",
+  "version": "0.1.0",
+  "description": "Agent-first ESLint v9+ flat config plugin that blocks common LLM React anti-patterns",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "eslint": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/estree": "^1.0.6"
+  }
+}
