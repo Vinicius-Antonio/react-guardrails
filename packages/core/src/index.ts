@@ -1,5 +1,6 @@
 export { ActionButton } from './ActionButton';
 export { useSafeAction } from './useSafeAction';
+export { clearQueryCache, serializeKey, useSafeQuery } from './useSafeQuery';
 export type {
   ActionButtonProps,
   ActionStatus,
